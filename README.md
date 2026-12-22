@@ -10,6 +10,12 @@
 | **Final PT** | 📄 [final-presentation.pdf](final-presentation.pdf) (27쪽) | **기상조건과 시간 특성을 반영한 MLP 기반 수도권 전력 계량값 예측** |
 | 분석 코드 | 💻 [code/final-analysis.ipynb](code/final-analysis.ipynb) | 전력·기상 데이터 정리, 회귀 비교, MLP 학습용 데이터 생성 (Colab) |
 
+## 예측 결과
+
+<img src="image/forecast-2025.png" width="100%">
+
+<sub>2025년 겨울·여름 각 1주의 실측값과 MLP(엑셀)·설계 함수 예측값이에요. 여름에는 MLP도 사용량을 높게 예측했어요. (Final PT 19쪽)</sub>
+
 ## Final PT 요약
 - **데이터**: 전력거래소 서울+경기 시간별 전력 계량값(GWh)과 기상청 ASOS 수도권 평균 기온·습도, 휴일. 2023–24년 학습, 2025년 테스트 (26,232시간, 결측·중복 없음)
 - **패턴**: 기온 효과는 15°C 부근이 가장 낮은 U자형이고, 휴일 낮에는 사용량이 줄어요. 2025년에는 계량값 자체가 낮아져서(수도권 −18%) 날씨·시간 변수만으로는 부족했어요.
